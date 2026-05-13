@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">MoodMelody</string>
+    <string name="title_mood_melody">🎵 Mood Melody</string>
+    <string name="subtitle_vibe">What\'s your vibe right now?</string>
+    <string name="label_energy">Energy Level</string>
+    <string name="label_emotion">Emotion</string>
+    <string name="label_time">Time of Day</string>
+    <string name="btn_tired">😴 Tired</string>
+    <string name="btn_normal">😐 Normal</string>
+    <string name="btn_energetic">⚡ Hyper</string>
+    <string name="btn_happy">😊 Happy</string>
+    <string name="btn_sad">😢 Sad</string>
+    <string name="btn_stressed">😤 Stressed</string>
+    <string name="btn_morning">☀️ Morning</string>
+    <string name="btn_afternoon">🌤️ Afternoon</string>
+    <string name="btn_night">🌙 Night</string>
+    <string name="btn_calculate">🎵 Find My Melody</string>
+    <string name="btn_info">ℹ️ How does this work?</string>
+    <string name="result_placeholder">Your melody will appear here…</string>
+    <string name="how_mood_melody_works">🎵 How Mood Melody Works</string>
+    <string name="mood_melody_is_a_mood_to_music_calculator_instead_of_calculating_numbers_it_calculates_your_perfect_soundtrack_based_on_how_you_feel_right_now">Mood Melody is a mood-to-music calculator. Instead of calculating numbers, it calculates your perfect soundtrack based on how you feel right now.</string>
+    <string name="step_1_pick_your_energy">Step 1 — Pick Your Energy</string>
+    <string name="are_you_feeling_tired_normal_or_full_of_energy_this_tells_us_the_tempo_and_intensity_of_music_you_need">Are you feeling tired, normal, or full of energy? This tells us the tempo and intensity of music you need.</string>
+    <string name="step_2_pick_your_emotion">Step 2 — Pick Your Emotion</string>
+    <string name="happy_sad_or_stressed_your_emotional_state_shapes_the_mood_and_genre_of_your_melody">Happy, sad, or stressed? Your emotional state shapes the mood and genre of your melody.</string>
+    <string name="step_3_pick_your_time_of_day">Step 3 — Pick Your Time of Day</string>
+    <string name="morning_afternoon_or_night_the_time_of_day_fine_tunes_your_recommendation_to_fit_the_moment_perfectly">Morning, afternoon, or night? The time of day fine-tunes your recommendation to fit the moment perfectly.</string>
+    <string name="step_4_hit_find_my_melody">Step 4 — Hit Find My Melody!</string>
+    <string name="the_app_combines_all_3_choices_to_calculate_your_perfect_genre_and_vibe_from_27_unique_combinations">The app combines all 3 choices to calculate your perfect genre and vibe from 27 unique combinations!</string>
+    <string name="got_it">Got it! 🎵</string>
+</resources>

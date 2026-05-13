@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1a1a2e">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp"
+        android:gravity="center">
+
+        <!-- Title -->
+        <TextView
+            android:id="@+id/titleText"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/title_mood_melody"
+            android:textSize="32sp"
+            android:textColor="#ffffff"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp"/>
+
+        <!-- Subtitle -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/subtitle_vibe"
+            android:textSize="16sp"
+            android:textColor="#aaaacc"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- SECTION: Energy -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_energy"
+            android:textSize="14sp"
+            android:textColor="#aaaacc"
+            android:textAllCaps="true"
+            android:layout_marginBottom="12dp"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:layout_marginBottom="24dp">
+
+            <Button
+                android:id="@+id/btnTired"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="@string/btn_tired"
+                android:backgroundTint="#2d2d44"
+                android:textColor="#ffffff"
+                android:layout_margin="4dp"
+                tools:ignore="VisualLintButtonSize" />
+
+            <Button
+                android:id="@+id/btnNormal"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="@string/btn_normal"
+                android:backgroundTint="#2d2d44"
+                android:textColor="#ffffff"
+                android:layout_margin="4dp"
+                tools:ignore="VisualLintButtonSize" />
+
+            <Button
+                android:id="@+id/btnEnergetic"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="@string/btn_energetic"
+                android:backgroundTint="#2d2d44"
+                android:textColor="#ffffff"
+                android:layout_margin="4dp"
+                tools:ignore="VisualLintButtonSize" />
+        </GridLayout>
+
+        <!-- SECTION: Emotion -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_emotion"
+            android:textSize="14sp"
+            android:textColor="#aaaacc"
+            android:textAllCaps="true"
+            android:layout_marginBottom="12dp"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:layout_marginBottom="24dp">
+
+            <Button
+                android:id="@+id/btnHappy"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="@string/btn_happy"
+                android:backgroundTint="#2d2d44"
+                android:textColor="#ffffff"
+                android:layout_margin="4dp"
+                tools:ignore="VisualLintButtonSize" />
+
+            <Button
+                android:id="@+id/btnSad"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="@string/btn_sad"
+                android:backgroundTint="#2d2d44"
+                android:textColor="#ffffff"
+                android:layout_margin="4dp"
+                tools:ignore="VisualLintButtonSize" />
+
+            <Button
+                android:id="@+id/btnStressed"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_row="0"
+                android:layout_column="2"
+                android:layout_columnWeight="1"
+                android:layout_margin="4dp"
+                android:backgroundTint="#2d2d44"
+                android:text="@string/btn_stressed"
+                android:textColor="#ffffff"
+                tools:ignore="VisualLintButtonSize" />
+        </GridLayout>
+
+        <!-- SECTION: Time of Day -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/label_time"
+            android:textSize="14sp"
+            android:textColor="#aaaacc"
+            android:textAllCaps="true"
+            android:layout_marginBottom="12dp"/>
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:layout_marginBottom="32dp">
+
+            <Button
+                android:id="@+id/btnMorning"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="@string/btn_morning"
+                android:backgroundTint="#2d2d44"
+                android:textColor="#ffffff"
+                android:layout_margin="4dp"
+                tools:ignore="VisualLintButtonSize" />
+
+            <Button
+                android:id="@+id/btnAfternoon"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="@string/btn_afternoon"
+                android:backgroundTint="#2d2d44"
+                android:textColor="#ffffff"
+                android:layout_margin="4dp"
+                tools:ignore="VisualLintButtonSize" />
+
+            <Button
+                android:id="@+id/btnNight"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_columnWeight="1"
+                android:text="@string/btn_night"
+                android:backgroundTint="#2d2d44"
+                android:textColor="#ffffff"
+                android:layout_margin="4dp"
+                tools:ignore="VisualLintButtonSize" />
+        </GridLayout>
+
+        <!-- Calculate Button -->
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_calculate"
+            android:backgroundTint="#7c4dff"
+            android:textColor="#ffffff"
+            android:textSize="18sp"
+            android:padding="16dp"
+            android:layout_marginBottom="24dp"
+            tools:ignore="VisualLintButtonSize" />
+
+        <!-- Result Box -->
+        <TextView
+            android:id="@+id/resultText"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/result_placeholder"
+            android:textSize="18sp"
+            android:textColor="#ffffff"
+            android:gravity="center"
+            android:background="#2d2d44"
+            android:padding="20dp"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Info Button -->
+        <Button
+            android:id="@+id/btnInfo"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_info"
+            android:backgroundTint="#2d2d44"
+            android:textColor="#aaaacc"/>
+
+    </LinearLayout>
+</ScrollView>

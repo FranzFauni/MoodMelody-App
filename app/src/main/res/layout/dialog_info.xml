@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="#1a1a2e">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <!-- Title -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/how_mood_melody_works"
+            android:textSize="22sp"
+            android:textColor="#ffffff"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Description -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/mood_melody_is_a_mood_to_music_calculator_instead_of_calculating_numbers_it_calculates_your_perfect_soundtrack_based_on_how_you_feel_right_now"
+            android:textSize="15sp"
+            android:textColor="#aaaacc"
+            android:layout_marginBottom="20dp"/>
+
+        <!-- Step 1 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/step_1_pick_your_energy"
+            android:textSize="16sp"
+            android:textColor="#7c4dff"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/are_you_feeling_tired_normal_or_full_of_energy_this_tells_us_the_tempo_and_intensity_of_music_you_need"
+            android:textSize="14sp"
+            android:textColor="#aaaacc"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Step 2 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/step_2_pick_your_emotion"
+            android:textSize="16sp"
+            android:textColor="#7c4dff"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/happy_sad_or_stressed_your_emotional_state_shapes_the_mood_and_genre_of_your_melody"
+            android:textSize="14sp"
+            android:textColor="#aaaacc"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Step 3 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/step_3_pick_your_time_of_day"
+            android:textSize="16sp"
+            android:textColor="#7c4dff"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/morning_afternoon_or_night_the_time_of_day_fine_tunes_your_recommendation_to_fit_the_moment_perfectly"
+            android:textSize="14sp"
+            android:textColor="#aaaacc"
+            android:layout_marginBottom="16dp"/>
+
+        <!-- Step 4 -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/step_4_hit_find_my_melody"
+            android:textSize="16sp"
+            android:textColor="#7c4dff"
+            android:textStyle="bold"
+            android:layout_marginBottom="6dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/the_app_combines_all_3_choices_to_calculate_your_perfect_genre_and_vibe_from_27_unique_combinations"
+            android:textSize="14sp"
+            android:textColor="#aaaacc"
+            android:layout_marginBottom="24dp"/>
+
+        <!-- Close Button -->
+        <Button
+            android:id="@+id/btnCloseModal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/got_it"
+            android:backgroundTint="#7c4dff"
+            android:textColor="#ffffff"
+            android:textSize="16sp"/>
+
+    </LinearLayout>
+</ScrollView>
